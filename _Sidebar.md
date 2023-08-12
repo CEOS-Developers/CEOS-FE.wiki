@@ -26,7 +26,7 @@
 <summary><strong>리크루팅</strong></summary>
 
 - [RECRUIT](https://github.com/CEOS-Developers/CEOS-FE/wiki/%EB%A6%AC%ED%81%AC%EB%A3%A8%ED%8C%85-%E2%80%90-RECRUIT)
-- [지원서 제출]()
+- [지원서 제출](https://github.com/CEOS-Developers/CEOS-FE/wiki/%EB%A6%AC%ED%81%AC%EB%A3%A8%ED%8C%85-%E2%80%90-%EC%A7%80%EC%9B%90%EC%84%9C-%EC%A0%9C%EC%B6%9C)
 - [FAQ]()
 
 </details>
