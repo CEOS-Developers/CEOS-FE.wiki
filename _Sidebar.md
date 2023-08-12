@@ -14,7 +14,7 @@
 <details>
 <summary><strong>페이지 수정</strong></summary>
 
-- [PROJECT]()
+- [PROJECT](https://github.com/CEOS-Developers/CEOS-FE/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%88%98%EC%A0%95-%E2%80%90-PROJECT)
 - [REWARD]()
 - [ACTIVITY]()
 - [MANAGEMENT]()
