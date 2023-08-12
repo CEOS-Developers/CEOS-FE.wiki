@@ -7,7 +7,7 @@
 <details>
 <summary><strong>지원 현황</strong></summary>
 
-- [지원 현황]()
+- [지원 현황](https://github.com/CEOS-Developers/CEOS-FE/wiki/%EC%A7%80%EC%9B%90-%ED%98%84%ED%99%A9)
 
 </details>
 
