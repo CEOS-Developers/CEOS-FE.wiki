@@ -1,4 +1,4 @@
-## 📌 페이지 수정
+## 📌 페이지 수정 - PROJECT
 
 ![image](https://github.com/CEOS-Developers/CEOS-FE/assets/76840145/c8e3b994-ad9c-4305-b385-4b242d66faa2)
 
