@@ -1,4 +1,4 @@
-## 📌 페이지 수정 ‐ MANAGAMENT
+## 📌 페이지 수정 ‐ MANAGEMENT
 
 <img width="1440" alt="스크린샷 2023-08-12 12 57 32" src="https://github.com/CEOS-Developers/CEOS-FE/assets/76840145/143f11a9-98b2-4a25-9db1-dd011abb92f0">
 
